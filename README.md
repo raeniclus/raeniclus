@@ -18,7 +18,7 @@
 * **ferrepro** — sistema de gestión de inventario y ventas en java con base de datos local.
 
 ### herramientas con las que trabajo
-`Python` · `Java` · `JavaScript / Node.js` · `SQL Server (SSMS)` · `PostgreSQL` · `Linux` · `Git`
+`Python` · `Java` · `JavaScript` · `HTML5` · `CSS` · `SQL Server (SSMS)` · `PostgreSQL` · `Git`
 
 <br>
 
