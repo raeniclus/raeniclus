@@ -1,10 +1,11 @@
 <div align="center">
-  <h1>hola, soy sebastian</h1>
 
-  <img src=./banner.gif />
-  <p>soy un actual estudiante de la carrera de ingeniería de sistemas e informática</p>
+  <img src=./helou.png />
+  <p>soy un estudiante de la carrera de ingeniería de sistemas e informática</p>
+  <p>soy un gran amante de la musica y el arte en general :3</p>
+
   <br/>
-
+ <img src=./banner0.gif /> 
   <!-- Contador de visitas y badges rápidos -->
   <img src="https://komarev.com/ghpvc/?username=raeniclus&label=Visits&color=0e75b6&style=flat-square" alt="Visits" />
   <img src="https://img.shields.io/github/followers/raeniclus?label=Followers&style=flat-square&color=1f2937" alt="Followers" />
