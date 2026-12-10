@@ -12,13 +12,13 @@
   <br/><br/>
 
   <!-- Botones de redes sociales (cambia los enlaces por los tuyos) -->
-  <a href="https://instagram.com/raeniclus" target="_blank">
+  <a href="https://instagram.com/sebasttttttian" target="_blank">
     <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://steamcommunity.com/id/raeniclus" target="_blank">
+  <a href="https://steamcommunity.com/id/sebasjksad" target="_blank">
     <img src="https://img.shields.io/badge/STEAM-171a21?style=for-the-badge&logo=steam&logoColor=white" />
   </a>
-  <a href="https://www.last.fm/user/raeniclus" target="_blank">
+  <a href="https://www.last.fm/user/desiiiiiiire" target="_blank">
     <img src="https://img.shields.io/badge/LAST.FM-d51007?style=for-the-badge&logo=lastdotfm&logoColor=white" />
   </a>
 
