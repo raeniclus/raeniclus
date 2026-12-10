@@ -3,7 +3,7 @@
   
   <p>
     soy un estudiante de ingeniería de sistemas e informática<br>
-    amante de la música, el arte y construir cosas por curiosidad :3
+    amante de la música, el arte y construir cosas por curiosidad
   </p>
 
 </div>
