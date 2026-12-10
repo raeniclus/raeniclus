@@ -29,7 +29,7 @@
 <br>
 
 <div align="center">
-  <img src="pleasedont.jpg" width="260" alt="Please don't steal my computer">
+  <img src="pleasedonstealt.jpg" width="400" alt="Please don't steal my computer">
   <br><br>
   
   <a href="https://www.last.fm/user/desiiiiiiire">
