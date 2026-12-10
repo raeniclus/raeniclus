@@ -9,7 +9,13 @@
 </div>
 <div align="center">
   <a href="https://www.last.fm/user/desiiiiiiire">
-    <img src="https://workers.dev" alt="mis canciones recientes...">
+    <img src="https://lastfm-recently-played.vercel.app/api?user=desiiiiiiire&count=5&width=450" alt="Last.fm Recent Tracks" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://www.last.fm/user/desiiiiiiire">
+    <img src="https://github-readme-lastfm.vercel.app/api?username=desiiiiiiire&theme=dark" alt="Now Playing" />
   </a>
 </div>
 
