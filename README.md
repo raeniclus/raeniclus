@@ -18,33 +18,50 @@
 <br>
 
 ### lo que hago / proyectos
-* **mi propia plataforma de historial musical** — una web hecha en python/flask y sqlite para visualizar mis estadísticas de escucha, descubrir artistas nuevos y explorar mis scrobbles con una interfaz oscura a mi gusto.
-* **biblioteca digital de física** — plataforma educativa con control de acceso por roles (node.js, postgresql y arquitectura zero trust con docker) donde me encargue del diseño, interfaz y funcionalidades.
-* **video downloader** — aplicación web hecha en python (`yt-dlp`) para descargar videos de twitter(x) y tiktok sin anuncios molestos.
-* **ferrepro** — sistema de gestión de inventario y ventas en java con base de datos local.
 
-### herramientas con las que trabajo
-`Python` · `Java` · `JavaScript` · `HTML5` · `CSS` · `SQL Server (SSMS)` · `PostgreSQL` · `Git`
+| proyecto | descripción | stack |
+| :--- | :--- | :--- |
+| **historial musical** | web para visualizar estadísticas de escucha, descubrir artistas y explorar scrobbles en modo oscuro | `python` `flask` `sqlite` |
+| **biblioteca de física** | plataforma educativa con control de acceso por roles y arquitectura zero trust | `node.js` `postgresql` `docker` |
+| [**video downloader**](https://github.com/raeniclus/twitter-video-downloader-bot) | bot y web para descargar videos de x (twitter) y tiktok sin anuncios | `python` `yt-dlp` |
+| [**ferrepro**](https://github.com/raeniclus/poo-202520) | sistema de gestión de inventario y ventas con base de datos local | `java` |
 
-<br>
-
+  
 <div align="center">
+
+  ### herramientas
+  <img src="https://img.shields.io/badge/python-161b22?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/java-161b22?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/javascript-161b22?style=flat-square&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/html5-161b22?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/css3-161b22?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/sql_server-161b22?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/postgresql-161b22?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/git-161b22?style=flat-square&logo=git&logoColor=white" />
+
+
+  <br><br>
+  <div align="center">
   <img src="pleasedonstealt.png" width="400" alt="Please don't steal my computer">
   <br><br>
   
   <a href="https://www.last.fm/user/desiiiiiiire">
-    <img src="https://img.shields.io/badge/last.fm-D51007?logo=last.fm&logoColor=white" alt="Last.fm">
+    <img src="https://img.shields.io/badge/last.fm-161b22?style=flat-square&logo=last.fm&logoColor=D51007" alt="Last.fm">
   </a>
   <a href="https://steamcommunity.com/profiles/76561199153972342/">
-    <img src="https://img.shields.io/badge/Steam-%23000000.svg?logo=steam&logoColor=white" alt="Steam">
+    <img src="https://img.shields.io/badge/steam-161b22?style=flat-square&logo=steam&logoColor=white" alt="Steam">
   </a>
   <a href="https://www.instagram.com/sebasttttttian">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram">
+    <img src="https://img.shields.io/badge/instagram-161b22?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram">
   </a>
   <a href="https://www.linkedin.com/in/sebastian-cuya-araujo-3ba17942b/">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/linkedin-161b22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn">
   </a>
+
   <br><br>
-  <img src="https://komarev.com/ghpvc/?username=raeniclus&label=visits&color=0e75b6&style=flat-square" alt="Visits" /></div>
+
+  <img src="https://komarev.com/ghpvc/?username=raeniclus&label=visits&color=161b22&style=flat-square" alt="Visits" />
+
+</div>
   
 </div>
