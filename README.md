@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Si subiste tu propia imagen/gif al repo, cambia el src de abajo por: ./banner.gif -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090a0f,50:1b2735,100:2c3e50&height=200&section=header&text=raeniclus&fontSize=55&fontColor=e2e8f0&desc=systems%20engineering%20%7C%20python%20%7C%20databases&descAlignY=68&descSize=18" width="100%" />
+  <img src=./banner.gif />
 
   <br/>
 
