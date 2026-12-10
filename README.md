@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Si subiste tu propia imagen/gif al repo, cambia el src de abajo por: ./banner.gif -->
-  <img src=./banner.gif />
+  <img src=./banner2.gif />
 
   <br/>
 
@@ -31,6 +31,8 @@
 
   <br/>
 
+  <img src=./banner.gif />
+  
   <h3>Technology Stack</h3>
 
   <p>
