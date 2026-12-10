@@ -6,7 +6,11 @@
     amante de la música, el arte y construir cosas por curiosidad :3
   </p>
 
-  <img src="banner2.gif" width="750" alt="Banner">
+</div>
+<div align="center">
+  <a href="https://www.last.fm/user/desiiiiiiire">
+    <img src="https://workers.dev" alt="mis canciones recientes...">
+  </a>
 </div>
 
 <br>
