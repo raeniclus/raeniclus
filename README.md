@@ -1,8 +1,8 @@
 <div align="center">
+  <h1>hola, soy sebastian</h1>
 
-  <!-- Si subiste tu propia imagen/gif al repo, cambia el src de abajo por: ./banner.gif -->
-  <img src=./banner2.gif />
-
+  <img src=./banner.gif />
+  <p>soy un actual estudiante de la carrera de ingeniería de sistemas e informática</p>
   <br/>
 
   <!-- Contador de visitas y badges rápidos -->
@@ -11,7 +11,6 @@
 
   <br/><br/>
 
-  <!-- Botones de redes sociales (cambia los enlaces por los tuyos) -->
   <a href="https://instagram.com/sebasttttttian" target="_blank">
     <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
@@ -23,41 +22,8 @@
   </a>
 
   <br/><br/>
-
-  <!-- Bio centrada en bloque -->
-  <p>
-    Estudiante de <b>Ingeniería de Sistemas e Informática</b> enfocado en desarrollo backend, automatización con bots y diseño de bases de datos relacionales. Me gusta construir herramientas ligeras sin relleno innecesario en <b>Python</b>, <b>Java</b> y <b>SQL</b>.
-  </p>
-
   <br/>
 
-  <img src=./banner.gif />
   
-  <h3>Technology Stack</h3>
-
-  <p>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-    <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  </p>
-
-  <br/>
-
-  <h3>My GitHub Stats</h3>
-
-  <!-- Fila 1: Estadísticas generales + Lenguajes más usados -->
-  <p>
-    <img height="170em" src="https://github-readme-stats-fast.vercel.app/api?username=raeniclus&show_icons=true&theme=radical&hide_border=false&border_color=30363d&bg_color=0d1117" />
-    <img height="170em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=raeniclus&layout=compact&theme=radical&hide_border=false&border_color=30363d&bg_color=0d1117" />
-  </p>
-
-  <!-- Fila 2: Racha de contribuciones centrada abajo -->
-  <p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=raeniclus&theme=radical&hide_border=false&border_color=30363d&background=0d1117" />
-  </p>
 
 </div>
