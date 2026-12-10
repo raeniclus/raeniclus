@@ -13,8 +13,8 @@
 
 ### lo que hago / proyectos
 * **mi propia plataforma de historial musical** — una web hecha en python/flask y sqlite para visualizar mis estadísticas de escucha, descubrir artistas nuevos y explorar mis scrobbles con una interfaz oscura a mi gusto.
-* **biblioteca digital de física** — plataforma educativa con control de acceso por roles (node.js, postgresql y arquitectura zero trust con docker) donde diseñé la estructura inicial, flujos y la interfaz.
-* **video downloader** — bot de telegram y aplicación web en python (`yt-dlp`) para descargar videos de x y tiktok sin anuncios ni rodeos.
+* **biblioteca digital de física** — plataforma educativa con control de acceso por roles (node.js, postgresql y arquitectura zero trust con docker) donde me encargue del dieseño, interfaz y funcionalidades.
+* **video downloader** — aplicación web hecha en python (`yt-dlp`) para descargar videos de twitter(x) y tiktok sin anuncios molestos.
 * **ferrepro** — sistema de gestión de inventario y ventas en java con base de datos local.
 
 ### herramientas con las que trabajo
@@ -27,15 +27,17 @@
   <br><br>
   
   <a href="https://www.last.fm/user/desiiiiiiire">
-    <img src="https://shields.io" alt="Last.fm">
+    <img src="[![LastFM](https://img.shields.io/badge/last.fm-D51007?logo=last.fm&logoColor=white)](#)" alt="Last.fm">
   </a>
   <a href="https://steamcommunity.com/profiles/76561199153972342/">
-    <img src="https://shields.io" alt="Steam">
+    <img src="[![Steam](https://img.shields.io/badge/Steam-%23000000.svg?logo=steam&logoColor=white)](#)" alt="Steam">
   </a>
   <a href="https://www.instagram.com/sebasttttttian">
-    <img src="https://shields.io" alt="Instagram">
+    <img src="[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](#)" alt="Instagram">
   </a>
-  
+  <a href="https://www.linkedin.com/in/sebastian-cuya-araujo-3ba17942b/">
+    <img src="[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](#)" alt="LinkedIn">
+  </a>
   <br><br>
   
   <img src="https://komarev.com" alt="Visits">
